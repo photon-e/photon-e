@@ -80,9 +80,9 @@ I'm working toward founding a tech company at the intersection of hardware and s
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=photon-e&show_icons=true&theme=radical)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=photon-e&layout=compact&theme=radical)
+![Top Languages](./profile/top-langs.svg)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=photon-e&theme=radical)
 
